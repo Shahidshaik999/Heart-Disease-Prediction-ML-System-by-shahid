@@ -1,0 +1,42 @@
+{
+  "Logistic Regression": {
+    "accuracy": 91.67,
+    "precision": 100.0,
+    "recall": 82.14,
+    "f1": 90.2,
+    "auc": 95.31,
+    "cv_accuracy": 79.5
+  },
+  "K-Nearest Neighbors": {
+    "accuracy": 90.0,
+    "precision": 100.0,
+    "recall": 78.57,
+    "f1": 88.0,
+    "auc": 95.93,
+    "cv_accuracy": 79.13
+  },
+  "Support Vector Machine": {
+    "accuracy": 90.0,
+    "precision": 100.0,
+    "recall": 78.57,
+    "f1": 88.0,
+    "auc": 93.97,
+    "cv_accuracy": 78.81
+  },
+  "Decision Tree": {
+    "accuracy": 80.0,
+    "precision": 90.0,
+    "recall": 64.29,
+    "f1": 75.0,
+    "auc": 79.85,
+    "cv_accuracy": 68.72
+  },
+  "Random Forest": {
+    "accuracy": 86.67,
+    "precision": 95.45,
+    "recall": 75.0,
+    "f1": 84.0,
+    "auc": 95.2,
+    "cv_accuracy": 74.1
+  }
+}
